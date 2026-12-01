@@ -32,4 +32,4 @@ The project aims to automate the resume screening process by analyzing resumes, 
 - Streamlit
 
 ## Project Status
-🚧 Currently under development.
+🚧 Completed successfully.
